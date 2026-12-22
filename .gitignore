@@ -1,0 +1,22 @@
+# secrets
+.env
+telegram_bot/.env
+*.env
+!.env.example
+
+# bot state
+*.db
+*.sqlite
+*.sqlite3
+telegram_bot/.posted.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
