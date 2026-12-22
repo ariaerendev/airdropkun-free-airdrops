@@ -1,6 +1,5 @@
 # 🪂 AirdropKUN Free Airdrops: Verified Free Airdrop Tracker & Telegram Bot
 
-[![Daily tracker update](https://github.com/ariaerendev/airdropkun-free-airdrops/actions/workflows/update-tracker.yml/badge.svg)](https://github.com/ariaerendev/airdropkun-free-airdrops/actions/workflows/update-tracker.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 [![Telegram Channel](https://img.shields.io/badge/Telegram-@airdropkunid-26A5E4?logo=telegram&logoColor=white)](https://t.me/airdropkunid)
