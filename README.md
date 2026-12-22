@@ -36,7 +36,7 @@
 _Table auto-generated from [`data/airdrops.json`](data/airdrops.json). Countdown as of 2026-12-22 09:14 UTC. 🟢 low risk · 🟡 medium risk · ⏰ closes within 72h._
 <!-- AIRDROP_TABLE_END -->
 
-Data lives in [`data/airdrops.json`](data/airdrops.json). A GitHub Action refreshes the countdown every day at 01:00 UTC (08:00 WIB). Deadlines marked "time TBA" had no announced closing time and are counted to the end of that day (WIB). Always double-check on the official site before acting.
+Data lives in [`data/airdrops.json`](data/airdrops.json). The countdown can be refreshed daily by the GitHub Action described below. Deadlines marked "time TBA" had no announced closing time and are counted to the end of that day (WIB). Always double-check on the official site before acting.
 
 ---
 
